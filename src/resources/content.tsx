@@ -68,11 +68,11 @@ const home: Home = {
         <strong className="ml-4">Pribadi1st</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
-          Featured work
+          My projects
         </Text>
       </Row>
     ),
-    href: "/work/building-once-ui-a-customizable-design-system",
+    href: "/projects",
   },
   subline: (
     <>
@@ -299,6 +299,13 @@ const work: Work = {
   // All projects will be listed on the /home and /work routes
 };
 
+const projects = {
+  path: "/projects",
+  label: "Projects",
+  title: `Projects – ${person.name}`,
+  description: `Design and development projects by ${person.name}`,
+};
+
 const gallery: Gallery = {
   path: "/gallery",
   label: "Gallery",
@@ -350,4 +357,4 @@ const gallery: Gallery = {
   ],
 };
 
-export { person, social, newsletter, home, about, blog, work, gallery };
+export { person, social, newsletter, home, about, blog, work, projects, gallery };
